@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background:	#aaa7cc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculator{
+    background:#5c5174;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.calculator form input{
+    font-size: 18px;
+    outline: 0;
+    border: 0;
+    border-radius: 35px;
+    width: 60px;
+    height: 60px;
+    box-shadow: 5px 1px 15px rgba(0, 0, 0, 0.3);
+    background: transparent;
+    margin: 5px 0;
+    color: #fff;
+    cursor: pointer;
+}
+
+form .display input{
+    border-radius: 0;
+}
+
+form input.chng{
+    width: 122px;
+    font-size: 20px;
+}
+
+form .display{
+    display: flex;
+    justify-content: flex-end;
+    margin: 9px 0;
+}
+
+form .display input{
+    text-align: right;
+    flex: 1;
+    font-size: 40px;
+    box-shadow: none;
+    outline: 50px;
+}
+
+form input.edit1{
+    color: rgb(227, 227, 17);
+}
